@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpintería Personalizada</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">
+            <h2>Carpintería Pro</h2>
+        </div>
+        <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#gallery">Galería</a></li>
+            <li><a href="#testimonials">Testimonios</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Muebles Personalizados con Excelencia</h1>
+            <p>Diseños únicos hechos a mano para tu hogar y oficina. Calidad artesanal que dura generaciones.</p>
+            <a href="#contact" class="cta-button">Solicita tu Cotización</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/alacena.jpg" alt="Alacena personalizada de madera">
+        </div>
+    </section>
+    <section id="about">
+        <div class="container">
+            <h2>Sobre Nuestra Carpintería</h2>
+            <p>Con años de experiencia en el arte de la carpintería, nos especializamos en crear muebles personalizados que combinan funcionalidad, belleza y durabilidad. Cada proyecto es único y refleja la visión de nuestros clientes.</p>
+            <div class="stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Proyectos Completados</p>
+                </div>
+                <div class="stat">
+                    <h3>15+</h3>
+                    <p>Años de Experiencia</p>
+                </div>
+                <div class="stat">
+                    <h3>100%</h3>
+                    <p>Satisfacción del Cliente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="services">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service">
+                    <h3>Muebles a Medida</h3>
+                    <p>Diseñamos y fabricamos muebles completamente personalizados según tus especificaciones.</p>
+                </div>
+                <div class="service">
+                    <h3>Restauración</h3>
+                    <p>Devolvemos la vida a muebles antiguos con técnicas tradicionales y materiales de calidad.</p>
+                </div>
+                <div class="service">
+                    <h3>Instalación Profesional</h3>
+                    <p>Servicio completo de instalación en tu hogar u oficina con garantía incluida.</p>
+                </div>
+                <div class="service">
+                    <h3>Consultoría de Diseño</h3>
+                    <p>Asesoramiento experto para optimizar espacios y crear ambientes funcionales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="gallery">
+        <div class="container">
+            <h2>Galería de Trabajos</h2>
+            <div class="gallery-grid">
+                <img src="images/gabinete-bajo/DSC00704.JPG" alt="Gabinete de cocina bajo">
+                <img src="images/cajonera/DSC00707.JPG" alt="Cajonera auxiliar con repisa">
+                <img src="images/mueble-tv-industrial/DSC00688.JPG" alt="Mueble de TV de estilo industrial">
+                <img src="images/cabecera-moderna/DSC00683.JPG" alt="Cabecera moderna con diseño flotante">
+                <img src="images/repisa-industrial/DSC00697.JPG" alt="Repisa industrial para cocina">
+            </div>
+            <div class="gallery-actions">
+                <a href="html/gallery.html" class="cta-button">Ver Más...</a>
+            </div>
+        </div>
+        <div id="modal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="modal-img">
+        </div>
+    </section>
+    <section id="testimonials">
+        <div class="container">
+            <h2>Lo que Dicen Nuestros Clientes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>"Excelente trabajo. Los muebles superaron nuestras expectativas en calidad y diseño."</p>
+                    <cite>- María González</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Profesionalismo y atención al detalle. Recomiendo ampliamente sus servicios."</p>
+                    <cite>- Carlos Rodríguez</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Transformaron nuestro espacio con muebles únicos. ¡Increíble resultado!"</p>
+                    <cite>- Ana López</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <p>¿Listo para tu proyecto personalizado? Envíanos tus detalles y te responderemos en 24 horas.</p>
+            <form id="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nombre:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Teléfono:</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje / Descripción del pedido:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Enviar Consulta</button>
+            </form>
+            <div id="form-message"></div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Carpintería Personalizada. Todos los derechos reservados.</p>
+            <p>Tel: (555) 123-4567 | Email: info@carpinteriapro.com</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
