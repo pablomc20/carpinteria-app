@@ -27,11 +27,11 @@ body {
     color: var(--color-text-dark);
     background-color: var(--color-bg-light);
     scroll-behavior: smooth;
+    padding-top: 60px;
 }
 
 #navbar {
     background-color: var(--color-bg-medium); /* Verde claro */
-    padding: .5rem .8rem;
     position: fixed;
     top: 0;
     width: 100%;
@@ -39,32 +39,52 @@ body {
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     transition: background-color 0.3s ease;
     display: flex;
+    justify-content: center;
     align-items: center;
-    justify-content: space-between;
-}
-
-#navbar .logo {
-    float: left;
-    margin-left: 2rem;
+    padding: 0.5rem;
 }
 
 #navbar ul {
     list-style: none;
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
     margin: 0;
     padding: 0;
+    width: 100%;
 }
 
 #navbar li {
-    margin: 0 1rem;
+    margin: 0;
 }
 
 #navbar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-decoration: none;
     color: var(--color-text-dark);
     font-weight: bold;
     transition: color 0.3s ease;
+    padding: 0.5rem;
+}
+
+#navbar i {
+    font-size: 1.5rem;
+}
+
+#navbar span {
+    display: none;
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+}
+
+#navbar li.active i {
+    color: var(--color-accent);
+}
+
+#navbar li.active span {
+    display: block;
 }
 
 #navbar a:hover {
@@ -511,20 +531,25 @@ section {
     right: 20px;
 }
 
+
 /* Responsivo */
 @media (max-width: 768px) {
-    #navbar .logo {
-        float: none;
-        text-align: center;
-        margin: 0;
+    .hamburger {
+        display: none;
     }
     #navbar ul {
-        flex-direction: column;
-        align-items: center;
-        margin-top: 1rem;
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
     }
     #navbar li {
-        margin: 0.5rem 0;
+        margin: 0;
+    }
+    #navbar i {
+        font-size: 1.2rem;
+    }
+    #navbar span {
+        font-size: 0.7rem;
     }
     #hero {
         flex-direction: column;
